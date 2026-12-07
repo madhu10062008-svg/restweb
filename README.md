@@ -552,10 +552,10 @@ body {
 ```
 
 ## OUTPUT:
-<img width="1592" height="815" alt="Screenshot 2026-12-07 142204" src="https://github.com/user-attachments/assets/880de2a1-0e9e-4bbe-b3a2-8e3e8bfe11a8" />
-<img width="1591" height="813" alt="Screenshot 2026-12-07 142136" src="https://github.com/user-attachments/assets/82a8eb69-32a3-410e-b41d-ccc9afbbce83" />
-<img width="1602" height="826" alt="Screenshot 2026-12-07 142117" src="https://github.com/user-attachments/assets/544987b1-8174-4b5a-b7d1-74a564870f66" />
-<img width="1595" height="812" alt="Screenshot 2026-12-07 142056" src="https://github.com/user-attachments/assets/a85e2d37-aa08-4558-bd75-ba202fc1c4a8" />
+<img width="1595" height="812" alt="Screenshot 2026-12-07 142056" src="https://github.com/user-attachments/assets/17b8b31a-8724-4401-a55b-b577e87d0b3e" />
+<img width="1602" height="826" alt="Screenshot 2026-12-07 142117" src="https://github.com/user-attachments/assets/a50d0ff6-30e3-4c25-8572-46a7f5d19575" />
+<img width="1591" height="813" alt="Screenshot 2026-12-07 142136" src="https://github.com/user-attachments/assets/2db819f8-4ac5-4e34-8d69-6b30fc53ecbc" />
+<img width="1592" height="815" alt="Screenshot 2026-12-07 142204" src="https://github.com/user-attachments/assets/1f0f2645-90fd-4137-99ce-e903ed824ef8" />
 
 
 
